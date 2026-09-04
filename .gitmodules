@@ -1,0 +1,9 @@
+[submodule "E-commerce"]
+	path = E-commerce
+	url = https://github.com/AhmedAli-06/week4-ecommerce.git
+[submodule "Project Dashboard"]
+	path = Project Dashboard
+	url = https://github.com/AhmedAli-06/week4-project-dashboard.git
+[submodule "Social Feed"]
+	path = Social Feed
+	url = https://github.com/AhmedAli-06/week4-social-feed.git
